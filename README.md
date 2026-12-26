@@ -288,6 +288,8 @@ The first step to building a roadmap is to gather information, categorize it und
 
 Special thanks to [u/No_Delivery_1049](https://www.reddit.com/user/No_Delivery_1049/) the reddit user who made this [comment](https://www.reddit.com/r/FPGA/comments/15g64oj/comment/juir34n/?utm_source=share&utm_medium=web2x&context=3) that served as the base of this roadmap.
 
-## Support saivarshithm
+---
 
-<a href="https://www.buymeacoffee.com/saivarshithm"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&amp;emoji=&amp;slug=saivarshithm&amp;button_colour=5F7FFF&amp;font_colour=ffffff&amp;font_family=Cookie&amp;outline_colour=000000&amp;coffee_colour=FFDD00" alt="Buy saivarshithm a coffee" width="210"></a>
+<p align="center">
+  <a href="https://www.buymeacoffee.com/saivarshithm"><img src="https://raw.githubusercontent.com/saivarshithm/saivarshithm/8f33a518f0b2caa0934ffccdc1d9faa2c931bc00/assets/coffee-card.png" width="420" alt="Buy saivarshithm a coffee"></a>
+</p>
